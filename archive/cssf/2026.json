@@ -1,8 +1,210 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-11-25T17:16:43.488Z",
+  "updated_at": "2026-11-30T19:19:01.139Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:cssf:p-27191",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Net assets of UCIs",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/11/net-assets-of-ucis/",
+      "published": "2026-11-30T05:00:57.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "UCITS"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "content_hash": "ada065d5f551c962",
+      "first_seen": "2026-09-09T08:46:35.317Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-10-28T12:59:14.864Z",
+          "content_hash": "a46a4af0678671fa",
+          "title": "Net assets of UCIs",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-30T12:38:31.344Z",
+          "content_hash": "531de5478926e93f",
+          "title": "Net assets of UCIs",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-09T08:46:35.317Z",
+          "content_hash": "00e67628019f4bf6",
+          "title": "Net assets of UCIs",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27301",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Breakdown according to currency",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/11/breakdown-according-to-currency/",
+      "published": "2026-11-30T05:00:42.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "content_hash": "2f748424af2ed6d2",
+      "first_seen": "2026-09-09T08:46:35.317Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-10-28T12:59:14.864Z",
+          "content_hash": "8d0e15b5a8e2054a",
+          "title": "Breakdown according to currency",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-30T12:38:31.344Z",
+          "content_hash": "25b21bbdcab1b431",
+          "title": "Breakdown according to currency",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-09T08:46:35.317Z",
+          "content_hash": "72d1c343ddbdb349",
+          "title": "Breakdown according to currency",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27265",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Origin of UCI initiators in Luxembourg",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/11/origin-of-uci-initiators-in-luxembourg/",
+      "published": "2026-11-30T05:00:31.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "UCITS"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "content_hash": "39a426039dee2145",
+      "first_seen": "2026-09-09T08:46:35.317Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-10-28T12:59:14.864Z",
+          "content_hash": "97081e101d2fea77",
+          "title": "Origin of UCI initiators in Luxembourg",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-09T08:46:35.317Z",
+          "content_hash": "0b30f49ac8231443",
+          "title": "Origin of UCI initiators in Luxembourg",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27174",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Number of UCIs",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/11/number-of-ucis/",
+      "published": "2026-11-30T05:00:17.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "UCITS"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "content_hash": "dacb6fc976f9dc4f",
+      "first_seen": "2026-09-09T08:46:35.317Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-10-28T12:59:14.864Z",
+          "content_hash": "c47048eaf21beeb7",
+          "title": "Number of UCIs",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-30T12:38:31.344Z",
+          "content_hash": "99148ff1a2fcb0ea",
+          "title": "Number of UCIs",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-09T08:46:35.317Z",
+          "content_hash": "4cf30f6f01f9c9a6",
+          "title": "Number of UCIs",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27232",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Investment policy of UCIs",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/11/investment-policy-of-ucis/",
+      "published": "2026-11-30T05:00:10.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "UCITS"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "content_hash": "8c52737ed70245a7",
+      "first_seen": "2026-09-09T08:46:35.317Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-10-28T12:59:14.864Z",
+          "content_hash": "b1b98f3e72082aaf",
+          "title": "Investment policy of UCIs",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-30T12:38:31.344Z",
+          "content_hash": "be5a1cd7fb72969d",
+          "title": "Investment policy of UCIs",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-09T08:46:35.317Z",
+          "content_hash": "8d313d37ab56153a",
+          "title": "Investment policy of UCIs",
+          "summary": null
+        }
+      ]
+    },
     {
       "id": "urn:regevent:v2:cssf:p-128774",
       "type": "guidance",
@@ -530,42 +732,6 @@
       "first_seen": "2026-10-30T12:59:09.676Z"
     },
     {
-      "id": "urn:regevent:v2:cssf:p-27191",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Net assets of UCIs",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/10/net-assets-of-ucis/",
-      "published": "2026-10-28T05:00:57.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-10-28T12:59:14.864Z",
-      "content_hash": "a46a4af0678671fa",
-      "first_seen": "2026-09-09T08:46:35.317Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-30T12:38:31.344Z",
-          "content_hash": "531de5478926e93f",
-          "title": "Net assets of UCIs",
-          "summary": null
-        },
-        {
-          "retrieved_at": "2026-09-09T08:46:35.317Z",
-          "content_hash": "00e67628019f4bf6",
-          "title": "Net assets of UCIs",
-          "summary": null
-        }
-      ]
-    },
-    {
       "id": "urn:regevent:v2:cssf:p-27353",
       "type": "guidance",
       "regulator": "cssf",
@@ -586,142 +752,6 @@
       "retrieved_at": "2026-10-28T12:59:14.864Z",
       "content_hash": "8bd1e1324615b2c5",
       "first_seen": "2026-10-28T12:59:14.864Z"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27301",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Breakdown according to currency",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/10/breakdown-according-to-currency/",
-      "published": "2026-10-28T05:00:42.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-10-28T12:59:14.864Z",
-      "content_hash": "8d0e15b5a8e2054a",
-      "first_seen": "2026-09-09T08:46:35.317Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-30T12:38:31.344Z",
-          "content_hash": "25b21bbdcab1b431",
-          "title": "Breakdown according to currency",
-          "summary": null
-        },
-        {
-          "retrieved_at": "2026-09-09T08:46:35.317Z",
-          "content_hash": "72d1c343ddbdb349",
-          "title": "Breakdown according to currency",
-          "summary": null
-        }
-      ]
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27265",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Origin of UCI initiators in Luxembourg",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/10/origin-of-uci-initiators-in-luxembourg/",
-      "published": "2026-10-28T05:00:31.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-10-28T12:59:14.864Z",
-      "content_hash": "97081e101d2fea77",
-      "first_seen": "2026-09-09T08:46:35.317Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-09T08:46:35.317Z",
-          "content_hash": "0b30f49ac8231443",
-          "title": "Origin of UCI initiators in Luxembourg",
-          "summary": null
-        }
-      ]
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27174",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Number of UCIs",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/10/number-of-ucis/",
-      "published": "2026-10-28T05:00:17.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-10-28T12:59:14.864Z",
-      "content_hash": "c47048eaf21beeb7",
-      "first_seen": "2026-09-09T08:46:35.317Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-30T12:38:31.344Z",
-          "content_hash": "99148ff1a2fcb0ea",
-          "title": "Number of UCIs",
-          "summary": null
-        },
-        {
-          "retrieved_at": "2026-09-09T08:46:35.317Z",
-          "content_hash": "4cf30f6f01f9c9a6",
-          "title": "Number of UCIs",
-          "summary": null
-        }
-      ]
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27232",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Investment policy of UCIs",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/10/investment-policy-of-ucis/",
-      "published": "2026-10-28T05:00:10.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-10-28T12:59:14.864Z",
-      "content_hash": "b1b98f3e72082aaf",
-      "first_seen": "2026-09-09T08:46:35.317Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-30T12:38:31.344Z",
-          "content_hash": "be5a1cd7fb72969d",
-          "title": "Investment policy of UCIs",
-          "summary": null
-        },
-        {
-          "retrieved_at": "2026-09-09T08:46:35.317Z",
-          "content_hash": "8d313d37ab56153a",
-          "title": "Investment policy of UCIs",
-          "summary": null
-        }
-      ]
     },
     {
       "id": "urn:regevent:v2:cssf:p-129692",
