@@ -1,8 +1,52 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-11-30T19:19:01.139Z",
+  "updated_at": "2026-12-02T02:40:19.670Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:cssf:p-130585",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning fraudulent activities performed under the name of the Luxembourg company Arta Capital 3, LP",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-performed-under-the-name-of-the-luxembourg-company-arta-capital-3-lp/",
+      "published": "2026-12-01T13:07:37.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
+      "content_hash": "80607837ccc651e7",
+      "first_seen": "2026-12-02T02:40:18.960Z"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130560",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning the website www.frun-invest.com",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-frun-invest-com/",
+      "published": "2026-12-01T07:40:05.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
+      "content_hash": "722f3bd903e0ab20",
+      "first_seen": "2026-12-02T02:40:18.960Z"
+    },
     {
       "id": "urn:regevent:v2:cssf:p-27191",
       "type": "guidance",

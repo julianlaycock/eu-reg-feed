@@ -1,7 +1,7 @@
 {
   "schema": "https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/schema/regevent.schema.json",
   "version": "0.3.0",
-  "generated_at": "2026-11-30T19:19:01.131Z",
+  "generated_at": "2026-12-02T02:40:19.660Z",
   "total_events": 40,
   "total_errors": 0,
   "sources": [
@@ -9,22 +9,83 @@
       "regulator": "esma",
       "events": 20,
       "errors": [],
-      "fetched_at": "2026-11-30T19:18:55.212Z"
+      "fetched_at": "2026-12-02T02:40:13.948Z"
     },
     {
       "regulator": "eba",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-11-30T19:18:57.679Z"
+      "fetched_at": "2026-12-02T02:40:16.268Z"
     },
     {
       "regulator": "cssf",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-11-30T19:19:00.424Z"
+      "fetched_at": "2026-12-02T02:40:18.960Z"
     }
   ],
   "events": [
+    {
+      "id": "urn:regevent:v2:eba:node-20314",
+      "type": "guidance",
+      "regulator": "eba",
+      "jurisdiction": "EU",
+      "title": "EBA E-mail alert 1 December, 2026",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.eba.europa.eu/node/20314",
+      "published": "2026-12-01T16:00:03.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
+      "content_hash": "81e8ac3896e9e273"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130585",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning fraudulent activities performed under the name of the Luxembourg company Arta Capital 3, LP",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-performed-under-the-name-of-the-luxembourg-company-arta-capital-3-lp/",
+      "published": "2026-12-01T13:07:37.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
+      "content_hash": "80607837ccc651e7"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130560",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning the website www.frun-invest.com",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-frun-invest-com/",
+      "published": "2026-12-01T07:40:05.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
+      "content_hash": "722f3bd903e0ab20"
+    },
     {
       "id": "urn:regevent:v2:eba:node-20311",
       "type": "guidance",
@@ -41,7 +102,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "6e8ad772b94e6ff7"
     },
     {
@@ -62,7 +123,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "ada065d5f551c962"
     },
     {
@@ -81,7 +142,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "2f748424af2ed6d2"
     },
     {
@@ -102,7 +163,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "39a426039dee2145"
     },
     {
@@ -123,7 +184,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "dacb6fc976f9dc4f"
     },
     {
@@ -144,7 +205,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "8c52737ed70245a7"
     },
     {
@@ -163,7 +224,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "9e3644fad8a1e8c2"
     },
     {
@@ -182,7 +243,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "0ccfaf8960733e1b"
     },
     {
@@ -201,7 +262,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "e95abd08319b19d4"
     },
     {
@@ -220,7 +281,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "b9e116a57a5bf186"
     },
     {
@@ -241,7 +302,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "7e19681e2257d200"
     },
     {
@@ -260,7 +321,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "63143a00b24e2bb7"
     },
     {
@@ -279,27 +340,8 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
+      "retrieved_at": "2026-12-02T02:40:18.960Z",
       "content_hash": "87b6c149487fa58f"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-130276",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Critical security vulnerabilities in NGINX (NGINX2ROOT)",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/critical-security-vulnerabilities-in-nginx-nginx2root/",
-      "published": "2026-11-20T07:22:05.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
-      "content_hash": "e233354e2748d62e"
     },
     {
       "id": "urn:regevent:v2:eba:node-20207",
@@ -317,27 +359,8 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "184685b1e8df2f94"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-130243",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Critical Memory Corruption Vulnerability in OpenJDK Base64 Decoder (Java4Shell)",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/critical-memory-corruption-vulnerability-in-openjdk-base64-decoder-java4shell/",
-      "published": "2026-11-18T10:26:36.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-11-30T19:19:00.424Z",
-      "content_hash": "e5fad0668e2e6f24"
     },
     {
       "id": "urn:regevent:v2:eba:node-20197",
@@ -355,7 +378,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "82919ef866484a94"
     },
     {
@@ -374,27 +397,8 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "4d5cb812c8d3825c"
-    },
-    {
-      "id": "urn:regevent:v2:eba:node-20174",
-      "type": "guidance",
-      "regulator": "eba",
-      "jurisdiction": "EU",
-      "title": "EBA E-mail alert 9 November, 2026",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.eba.europa.eu/node/20174",
-      "published": "2026-11-09T16:00:03.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
-      "content_hash": "7f338c2424b9770a"
     },
     {
       "id": "urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation",
@@ -412,7 +416,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "b6056e80f4df3e4d"
     },
     {
@@ -431,7 +435,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "b54534735ad6b41f"
     },
     {
@@ -454,7 +458,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "471f272e0cffe853"
     },
     {
@@ -473,7 +477,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "832e5268ffa78353"
     },
     {
@@ -492,7 +496,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "4d6b2156139026ef"
     },
     {
@@ -511,7 +515,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "a9ec0ab2482a4163"
     },
     {
@@ -530,7 +534,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "98fd8e8aa372d7ac"
     },
     {
@@ -549,7 +553,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "1354b107d9e2acb2"
     },
     {
@@ -568,7 +572,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "638368db656dbe8b"
     },
     {
@@ -591,7 +595,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "625865e10706f028"
     },
     {
@@ -610,7 +614,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "88cea0b3535fcaf4"
     },
     {
@@ -629,7 +633,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "ad630c5212e7f3ee"
     },
     {
@@ -648,7 +652,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "733030adc4303d82"
     },
     {
@@ -671,7 +675,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "83124f2b8b132e50"
     },
     {
@@ -694,7 +698,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "0f46557c2c241047"
     },
     {
@@ -713,7 +717,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "2d34691a3380c2ca"
     },
     {
@@ -732,7 +736,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "2fa87b186b95c9c5"
     },
     {
@@ -751,7 +755,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "65fb2bd1c6637a02"
     },
     {
@@ -770,7 +774,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "4a9a8a90bd3f77d2"
     },
     {
@@ -789,7 +793,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-11-30T19:18:55.212Z",
+      "retrieved_at": "2026-12-02T02:40:13.948Z",
       "content_hash": "77088cc1a7ee4978"
     },
     {
@@ -808,7 +812,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-11-30T19:18:57.679Z",
+      "retrieved_at": "2026-12-02T02:40:16.268Z",
       "content_hash": "680fcc63e9bdc1dc"
     }
   ]
