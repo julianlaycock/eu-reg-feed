@@ -3,8 +3,41 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-02T02:40:19.762Z</updated>
+  <updated>2026-12-03T07:29:52.526Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20317</id>
+    <title>EBA E-mail alert 2 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20317"/>
+    <updated>2026-12-02T16:00:03.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130632</id>
+    <title>The CEAOB released its inaugural Inspection Report</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/the-ceaob-released-its-inaugural-inspection-report/"/>
+    <updated>2026-12-02T14:54:58.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130611</id>
+    <title>Warning concerning the fraudulent activities carried out by Financial Coins Opportunities</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-financial-coins-opportunities/"/>
+    <updated>2026-12-02T10:08:15.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="warning"/>
+    <category term="investor-protection"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130607</id>
+    <title>Global situation of undertakings for collective investment at the end of October 2026</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/global-situation-of-undertakings-for-collective-investment-at-the-end-of-october-2026/"/>
+    <updated>2026-12-02T09:53:01.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20314</id>
     <title>EBA E-mail alert 1 December, 2026</title>
@@ -108,36 +141,11 @@
     <category term="guidance"/>
   </entry>
   <entry>
-    <id>urn:regevent:v2:cssf:p-128774</id>
-    <title>Investment fund managers</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/investment-fund-managers/"/>
-    <updated>2026-11-25T13:00:39.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130382</id>
-    <title>Warning concerning fraudulent activities by persons misusing the name of OREA CAPITAL S.A.</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-orea-capital-s-a/"/>
-    <updated>2026-11-25T07:10:02.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
-  </entry>
-  <entry>
     <id>urn:regevent:v2:eba:node-20221</id>
     <title>EBA E-mail alert 20 November, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20221"/>
     <updated>2026-11-20T16:00:02.000Z</updated>
     <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130306</id>
-    <title>Access to eDesk restored</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/access-to-edesk-restored/"/>
-    <updated>2026-11-20T15:06:20.000Z</updated>
-    <author><name>CSSF</name></author>
     <category term="guidance"/>
   </entry>
   <entry>
@@ -153,14 +161,6 @@
     <title>EBA E-mail alert 16 November, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20197"/>
     <updated>2026-11-16T16:00:02.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20193</id>
-    <title>EBA E-mail alert 13 November, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20193"/>
-    <updated>2026-11-13T16:00:03.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>
