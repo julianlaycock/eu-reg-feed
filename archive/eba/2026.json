@@ -1,8 +1,28 @@
 {
   "regulator": "eba",
   "year": 2026,
-  "updated_at": "2026-12-04T14:55:26.683Z",
+  "updated_at": "2026-12-05T15:41:23.796Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:eba:node-20328",
+      "type": "guidance",
+      "regulator": "eba",
+      "jurisdiction": "EU",
+      "title": "EBA E-mail alert 4 December, 2026",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.eba.europa.eu/node/20328",
+      "published": "2026-12-04T16:00:02.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-05T15:41:20.391Z",
+      "content_hash": "34bd6e7bb0e9ec72",
+      "first_seen": "2026-12-05T15:41:20.391Z"
+    },
     {
       "id": "urn:regevent:v2:eba:node-20323",
       "type": "guidance",
