@@ -3,8 +3,16 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-08T18:34:09.660Z</updated>
+  <updated>2026-12-09T21:07:07.159Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20348</id>
+    <title>EBA E-mail alert 9 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20348"/>
+    <updated>2026-12-09T16:00:02.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20341</id>
     <title>EBA E-mail alert 8 December, 2026</title>
@@ -153,14 +161,6 @@
     <title>EBA E-mail alert 27 November, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20308"/>
     <updated>2026-11-27T16:00:03.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20304</id>
-    <title>EBA E-mail alert 26 November, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20304"/>
-    <updated>2026-11-26T16:00:03.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>
