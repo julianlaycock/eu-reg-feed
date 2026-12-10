@@ -1,7 +1,7 @@
 {
   "schema": "https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/schema/regevent.schema.json",
   "version": "0.3.0",
-  "generated_at": "2026-12-09T21:07:07.058Z",
+  "generated_at": "2026-12-10T22:51:54.747Z",
   "total_events": 40,
   "total_errors": 0,
   "sources": [
@@ -9,19 +9,19 @@
       "regulator": "esma",
       "events": 20,
       "errors": [],
-      "fetched_at": "2026-12-09T21:07:00.678Z"
+      "fetched_at": "2026-12-10T22:51:48.459Z"
     },
     {
       "regulator": "eba",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-09T21:07:03.114Z"
+      "fetched_at": "2026-12-10T22:51:51.632Z"
     },
     {
       "regulator": "cssf",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-09T21:07:06.037Z"
+      "fetched_at": "2026-12-10T22:51:54.201Z"
     }
   ],
   "events": [
@@ -41,7 +41,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "6a923bac2624f7cc"
     },
     {
@@ -60,7 +60,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "faec391a152099dd"
     },
     {
@@ -79,7 +79,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "4f390833646100c6"
     },
     {
@@ -98,7 +98,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "34bd6e7bb0e9ec72"
     },
     {
@@ -117,7 +117,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "3d0ae447cc558d11"
     },
     {
@@ -136,7 +136,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "2667d88f7e4fad93"
     },
     {
@@ -155,7 +155,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "b25524c40e7b3c13"
     },
     {
@@ -176,7 +176,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "f1ee0d3abbcd6269"
     },
     {
@@ -195,7 +195,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "0f70656321ef74ef"
     },
     {
@@ -214,7 +214,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "81e8ac3896e9e273"
     },
     {
@@ -235,7 +235,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "80607837ccc651e7"
     },
     {
@@ -256,7 +256,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "722f3bd903e0ab20"
     },
     {
@@ -275,7 +275,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "6e8ad772b94e6ff7"
     },
     {
@@ -296,7 +296,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "ada065d5f551c962"
     },
     {
@@ -315,7 +315,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "2f748424af2ed6d2"
     },
     {
@@ -336,7 +336,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "39a426039dee2145"
     },
     {
@@ -357,7 +357,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "dacb6fc976f9dc4f"
     },
     {
@@ -378,7 +378,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:06.037Z",
+      "retrieved_at": "2026-12-10T22:51:54.201Z",
       "content_hash": "8c52737ed70245a7"
     },
     {
@@ -397,7 +397,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "9e3644fad8a1e8c2"
     },
     {
@@ -416,7 +416,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "b6056e80f4df3e4d"
     },
     {
@@ -426,7 +426,7 @@
       "jurisdiction": "EU",
       "title": "Consultation on the update to the Guidelines on disclosure requirements under the Prospectus Regulation",
       "title_lang": "en",
-      "summary": null,
+      "summary": "Responses published",
       "url": "https://www.esma.europa.eu/press-news/consultations/consultation-update-guidelines-disclosure-requirements-under-prospectus",
       "published": "2026-09-09T00:00:00.000Z",
       "effective_date": null,
@@ -435,8 +435,8 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
-      "content_hash": "b54534735ad6b41f"
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
+      "content_hash": "ab9952ac01526071"
     },
     {
       "id": "urn:regevent:v2:esma:consultation-reporting-framework-under-emir-clea-5343b289",
@@ -458,7 +458,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "471f272e0cffe853"
     },
     {
@@ -477,7 +477,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "832e5268ffa78353"
     },
     {
@@ -496,7 +496,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "4d6b2156139026ef"
     },
     {
@@ -515,7 +515,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "a9ec0ab2482a4163"
     },
     {
@@ -534,7 +534,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "98fd8e8aa372d7ac"
     },
     {
@@ -553,7 +553,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "1354b107d9e2acb2"
     },
     {
@@ -572,7 +572,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "638368db656dbe8b"
     },
     {
@@ -595,7 +595,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "625865e10706f028"
     },
     {
@@ -614,7 +614,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "88cea0b3535fcaf4"
     },
     {
@@ -633,7 +633,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "ad630c5212e7f3ee"
     },
     {
@@ -652,7 +652,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "733030adc4303d82"
     },
     {
@@ -675,7 +675,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "83124f2b8b132e50"
     },
     {
@@ -698,7 +698,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "0f46557c2c241047"
     },
     {
@@ -717,7 +717,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "2d34691a3380c2ca"
     },
     {
@@ -736,7 +736,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "2fa87b186b95c9c5"
     },
     {
@@ -755,7 +755,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "65fb2bd1c6637a02"
     },
     {
@@ -774,7 +774,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "4a9a8a90bd3f77d2"
     },
     {
@@ -793,7 +793,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-09T21:07:00.678Z",
+      "retrieved_at": "2026-12-10T22:51:48.459Z",
       "content_hash": "77088cc1a7ee4978"
     },
     {
@@ -812,7 +812,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-09T21:07:03.114Z",
+      "retrieved_at": "2026-12-10T22:51:51.632Z",
       "content_hash": "680fcc63e9bdc1dc"
     }
   ]
