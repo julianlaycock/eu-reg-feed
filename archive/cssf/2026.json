@@ -1,8 +1,30 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-12-03T07:29:52.392Z",
+  "updated_at": "2026-12-11T23:36:19.736Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:cssf:p-130810",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-caixabank-wealth-management-luxembourg-s-a/",
+      "published": "2026-12-11T14:17:30.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "content_hash": "dda443d9dba1e5ba",
+      "first_seen": "2026-12-11T23:36:18.762Z"
+    },
     {
       "id": "urn:regevent:v2:cssf:p-130632",
       "type": "guidance",

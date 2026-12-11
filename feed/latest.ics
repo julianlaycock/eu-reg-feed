@@ -5,9 +5,25 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:EU regulatory deadlines
 BEGIN:VEVENT
+UID:urn:regevent:v2:esma:call-evidence-supporting-assessment-effectivenes-0
+ cec3e6e
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:ESMA: Call for evidence for supporting the assessment of the effect
+ iveness of the Active Account Requirement
+DESCRIPTION:Published: 2026-12-11\nhttps://www.esma.europa.eu/press-news/co
+ nsultations/call-evidence-supporting-assessment-effectiveness-active-accou
+ nt
+URL:https://www.esma.europa.eu/press-news/consultations/call-evidence-suppo
+ rting-assessment-effectiveness-active-account
+CATEGORIES:consultation
+END:VEVENT
+BEGIN:VEVENT
 UID:urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ESMA: Call for evidence on the CCP collateral tokenisation
@@ -20,8 +36,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-update-guidelines-disclosure-requir-9
  adafeeb
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:ESMA: Consultation on the update to the Guidelines on disclosure re
@@ -36,8 +52,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-reporting-framework-under-emir-clea-5
  343b289
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:ESMA: Consultation on the reporting framework under EMIR for cleari
@@ -52,8 +68,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-technical-advice-selected-kpis-unde-d
  c015ade
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:ESMA: Consultation on technical advice on selected KPIs under the T
@@ -68,8 +84,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-amendments-guidelines-standardised-90
  c7e0d6
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
 SUMMARY:ESMA: Consultation on Amendments to the Guidelines on standardised 
@@ -84,8 +100,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-guidelines-stress-test-scenarios-un-3
  ce39d05
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:ESMA: Consultation on the Guidelines on stress test scenarios under
@@ -100,8 +116,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:call-evidence-market-structure-european-equity-m-3
  86b860e
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:ESMA: Call for Evidence on the market structure of European equity 
@@ -116,8 +132,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-paper-guidelines-endorsement-under-3f
  346730
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:ESMA: Consultation Paper for Guidelines on Endorsement under Articl
@@ -132,8 +148,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:call-evidence-restricted-subscription-and-privat-a
  0c3c558
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:ESMA: Call for Evidence on the restricted subscription and private 
@@ -148,8 +164,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-regulatory-standards-post-trade-ris-2
  6704627
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
 SUMMARY:ESMA: Consultation on the regulatory standards on the post-trade ri
@@ -164,8 +180,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-joint-esma-and-eba-guidelines-asses-5
  970d538
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:ESMA: Consultation on the joint ESMA and EBA guidelines on the asse
@@ -181,8 +197,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-guarantees-ccp-collateral-and-certa-7
  1e1a9c2
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:ESMA: Consultation on guarantees as CCP collateral and on certain a
@@ -197,8 +213,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-mar-guidelines-delay-disclosure-ins-a
  249a363
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:ESMA: Consultation on MAR Guidelines on delay in the disclosure of 
@@ -213,8 +229,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-emir-3-draft-rts-participation-requ-5
  b433702
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20260105
 DTEND;VALUE=DATE:20260106
 SUMMARY:ESMA: Consultation on the EMIR 3 draft RTS on Participation Require
@@ -229,8 +245,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-emir-3-draft-rts-margin-transparenc-4
  5ae25ca
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20250908
 DTEND;VALUE=DATE:20250909
 SUMMARY:ESMA: Consultation on EMIR 3 draft RTS on Margin Transparency requi
@@ -245,8 +261,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-draft-rts-information-clearing-fees-6
  a0f22fc
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20250908
 DTEND;VALUE=DATE:20250909
 SUMMARY:ESMA: Consultation on the Draft RTS on information on clearing fees
@@ -261,8 +277,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:discussion-paper-integrated-collection-funds-dat-3
  742e831
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20250921
 DTEND;VALUE=DATE:20250922
 SUMMARY:ESMA: Discussion Paper on the integrated collection of funds’ dat
@@ -277,8 +293,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:call-evidence-comprehensive-approach-simplificat-6
  43b3504
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20250919
 DTEND;VALUE=DATE:20250920
 SUMMARY:ESMA: Call for evidence on a comprehensive approach for the simplif
@@ -293,8 +309,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:urn:regevent:v2:esma:consultation-methodology-calculation-market-capi-6
  75dcef1
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
+DTSTAMP:20261211T233619Z
+LAST-MODIFIED:20261211T233613Z
 DTSTART;VALUE=DATE:20250725
 DTEND;VALUE=DATE:20250726
 SUMMARY:ESMA: Consultation on the Methodology for the calculation of market
@@ -303,22 +319,6 @@ DESCRIPTION:Published: 2025-06-19\nhttps://www.esma.europa.eu/press-news/co
  nsultations/consultation-methodology-calculation-market-capitalisation
 URL:https://www.esma.europa.eu/press-news/consultations/consultation-method
  ology-calculation-market-capitalisation
-CATEGORIES:consultation
-END:VEVENT
-BEGIN:VEVENT
-UID:urn:regevent:v2:esma:call-evidence-retail-investor-journey-understand-2
- ab446eb
-DTSTAMP:20261210T225154Z
-LAST-MODIFIED:20261210T225148Z
-DTSTART;VALUE=DATE:20250721
-DTEND;VALUE=DATE:20250722
-SUMMARY:ESMA: Call for evidence on the retail investor journey: understandi
- ng retail participation in capital markets
-DESCRIPTION:Responses published\nPublished: 2025-05-21\nhttps://www.esma.eu
- ropa.eu/press-news/consultations/call-evidence-retail-investor-journey-und
- erstanding-retail-participation
-URL:https://www.esma.europa.eu/press-news/consultations/call-evidence-retai
- l-investor-journey-understanding-retail-participation
 CATEGORIES:consultation
 END:VEVENT
 END:VCALENDAR

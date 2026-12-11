@@ -1,8 +1,28 @@
 {
   "regulator": "esma",
   "year": 2026,
-  "updated_at": "2026-12-10T22:51:54.757Z",
+  "updated_at": "2026-12-11T23:36:19.753Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:esma:call-evidence-supporting-assessment-effectivenes-0cec3e6e",
+      "type": "consultation",
+      "regulator": "esma",
+      "jurisdiction": "EU",
+      "title": "Call for evidence for supporting the assessment of the effectiveness of the Active Account Requirement",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.esma.europa.eu/press-news/consultations/call-evidence-supporting-assessment-effectiveness-active-account",
+      "published": "2026-12-11T00:00:00.000Z",
+      "effective_date": null,
+      "response_deadline": "2027-02-12",
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "open",
+      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "content_hash": "a821e8c61c37ce65",
+      "first_seen": "2026-12-11T23:36:13.451Z"
+    },
     {
       "id": "urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation",
       "type": "consultation",

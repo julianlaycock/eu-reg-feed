@@ -3,8 +3,26 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-10T22:51:54.865Z</updated>
+  <updated>2026-12-11T23:36:19.881Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130810</id>
+    <title>Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-caixabank-wealth-management-luxembourg-s-a/"/>
+    <updated>2026-12-11T14:17:30.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="warning"/>
+    <category term="investor-protection"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:esma:call-evidence-supporting-assessment-effectivenes-0cec3e6e</id>
+    <title>Call for evidence for supporting the assessment of the effectiveness of the Active Account Requirement</title>
+    <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/call-evidence-supporting-assessment-effectiveness-active-account"/>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <author><name>ESMA</name></author>
+    <category term="consultation"/>
+    <summary>Response deadline: 2027-02-12 (open)</summary>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20348</id>
     <title>EBA E-mail alert 9 December, 2026</title>
@@ -143,15 +161,6 @@
     <title>Number of UCIs</title>
     <link rel="alternate" href="https://www.cssf.lu/en/2026/11/number-of-ucis/"/>
     <updated>2026-11-30T05:00:17.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-    <category term="UCITS"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-27232</id>
-    <title>Investment policy of UCIs</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/investment-policy-of-ucis/"/>
-    <updated>2026-11-30T05:00:10.000Z</updated>
     <author><name>CSSF</name></author>
     <category term="guidance"/>
     <category term="UCITS"/>
@@ -354,16 +363,6 @@ Response deadline: 2025-09-19 (closed)</summary>
     <author><name>ESMA</name></author>
     <category term="consultation"/>
     <summary>Response deadline: 2025-07-25 (closed)</summary>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:esma:call-evidence-retail-investor-journey-understand-2ab446eb</id>
-    <title>Call for evidence on the retail investor journey: understanding retail participation in capital markets</title>
-    <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/call-evidence-retail-investor-journey-understanding-retail-participation"/>
-    <updated>2025-05-21T00:00:00.000Z</updated>
-    <author><name>ESMA</name></author>
-    <category term="consultation"/>
-    <summary>Responses published
-Response deadline: 2025-07-21 (closed)</summary>
   </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-17072</id>
