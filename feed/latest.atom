@@ -3,8 +3,49 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-11T23:36:19.881Z</updated>
+  <updated>2026-12-15T01:52:50.621Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20360</id>
+    <title>EBA E-mail alert 14 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20360"/>
+    <updated>2026-12-14T16:00:03.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130848</id>
+    <title>Profit and loss account of credit institutions as at 30 September 2026 (only in French)</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/profit-and-loss-account-of-credit-institutions-as-at-30-september-2026/"/>
+    <updated>2026-12-14T15:01:17.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130840</id>
+    <title>Multiple Critical and High-Severity Vulnerabilities Affecting Microsoft IIS, ASP.NET, HTTP.sys and Exchange Server</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/multiple-critical-and-high-severity-vulnerabilities-affecting-microsoft-iis-asp-net-http-sys-and-exchange-server/"/>
+    <updated>2026-12-14T12:37:06.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130828</id>
+    <title>DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/"/>
+    <updated>2026-12-14T08:02:36.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+    <summary>Legislation: DORA (Regulation (EU) 2022/2554)</summary>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-26418</id>
+    <title>Structure of assets and liabilities of banks</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/structure-of-assets-and-liabilities-of-banks/"/>
+    <updated>2026-12-14T05:00:46.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:cssf:p-130810</id>
     <title>Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.</title>
@@ -127,49 +168,6 @@
     <title>EBA E-mail alert 30 November, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20311"/>
     <updated>2026-11-30T16:00:03.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-27191</id>
-    <title>Net assets of UCIs</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/net-assets-of-ucis/"/>
-    <updated>2026-11-30T05:00:57.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-    <category term="UCITS"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-27301</id>
-    <title>Breakdown according to currency</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/breakdown-according-to-currency/"/>
-    <updated>2026-11-30T05:00:42.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-27265</id>
-    <title>Origin of UCI initiators in Luxembourg</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/origin-of-uci-initiators-in-luxembourg/"/>
-    <updated>2026-11-30T05:00:31.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-    <category term="UCITS"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-27174</id>
-    <title>Number of UCIs</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/11/number-of-ucis/"/>
-    <updated>2026-11-30T05:00:17.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-    <category term="UCITS"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20308</id>
-    <title>EBA E-mail alert 27 November, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20308"/>
-    <updated>2026-11-27T16:00:03.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>

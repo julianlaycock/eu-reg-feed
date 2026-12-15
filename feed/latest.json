@@ -1,7 +1,7 @@
 {
   "schema": "https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/schema/regevent.schema.json",
   "version": "0.3.0",
-  "generated_at": "2026-12-11T23:36:19.726Z",
+  "generated_at": "2026-12-15T01:52:50.521Z",
   "total_events": 40,
   "total_errors": 0,
   "sources": [
@@ -9,22 +9,121 @@
       "regulator": "esma",
       "events": 20,
       "errors": [],
-      "fetched_at": "2026-12-11T23:36:13.451Z"
+      "fetched_at": "2026-12-15T01:52:44.288Z"
     },
     {
       "regulator": "eba",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-11T23:36:15.918Z"
+      "fetched_at": "2026-12-15T01:52:46.547Z"
     },
     {
       "regulator": "cssf",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-11T23:36:18.762Z"
+      "fetched_at": "2026-12-15T01:52:49.570Z"
     }
   ],
   "events": [
+    {
+      "id": "urn:regevent:v2:eba:node-20360",
+      "type": "guidance",
+      "regulator": "eba",
+      "jurisdiction": "EU",
+      "title": "EBA E-mail alert 14 December, 2026",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.eba.europa.eu/node/20360",
+      "published": "2026-12-14T16:00:03.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
+      "content_hash": "02cf33292a634a49"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130848",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Profit and loss account of credit institutions as at 30 September 2026 (only in French)",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/profit-and-loss-account-of-credit-institutions-as-at-30-september-2026/",
+      "published": "2026-12-14T15:01:17.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
+      "content_hash": "939aefcfab5f6f7b"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130840",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Multiple Critical and High-Severity Vulnerabilities Affecting Microsoft IIS, ASP.NET, HTTP.sys and Exchange Server",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/multiple-critical-and-high-severity-vulnerabilities-affecting-microsoft-iis-asp-net-http-sys-and-exchange-server/",
+      "published": "2026-12-14T12:37:06.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
+      "content_hash": "af1b3f102e03f849"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130828",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/",
+      "published": "2026-12-14T08:02:36.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [
+        {
+          "name": "DORA (Regulation (EU) 2022/2554)"
+        }
+      ],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
+      "content_hash": "32a3386bcb7bbc6c"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-26418",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Structure of assets and liabilities of banks",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/structure-of-assets-and-liabilities-of-banks/",
+      "published": "2026-12-14T05:00:46.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
+      "content_hash": "bf892765df8818c5"
+    },
     {
       "id": "urn:regevent:v2:cssf:p-130810",
       "type": "warning",
@@ -43,7 +142,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
       "content_hash": "dda443d9dba1e5ba"
     },
     {
@@ -62,7 +161,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "a821e8c61c37ce65"
     },
     {
@@ -81,7 +180,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "6a923bac2624f7cc"
     },
     {
@@ -100,7 +199,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "faec391a152099dd"
     },
     {
@@ -119,7 +218,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "4f390833646100c6"
     },
     {
@@ -138,7 +237,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "34bd6e7bb0e9ec72"
     },
     {
@@ -157,7 +256,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "3d0ae447cc558d11"
     },
     {
@@ -176,7 +275,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "2667d88f7e4fad93"
     },
     {
@@ -195,7 +294,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
       "content_hash": "b25524c40e7b3c13"
     },
     {
@@ -216,7 +315,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
       "content_hash": "f1ee0d3abbcd6269"
     },
     {
@@ -235,7 +334,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
       "content_hash": "0f70656321ef74ef"
     },
     {
@@ -254,7 +353,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "81e8ac3896e9e273"
     },
     {
@@ -275,7 +374,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
       "content_hash": "80607837ccc651e7"
     },
     {
@@ -296,7 +395,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
+      "retrieved_at": "2026-12-15T01:52:49.570Z",
       "content_hash": "722f3bd903e0ab20"
     },
     {
@@ -315,109 +414,8 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "6e8ad772b94e6ff7"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27191",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Net assets of UCIs",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/net-assets-of-ucis/",
-      "published": "2026-11-30T05:00:57.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
-      "content_hash": "ada065d5f551c962"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27301",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Breakdown according to currency",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/breakdown-according-to-currency/",
-      "published": "2026-11-30T05:00:42.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
-      "content_hash": "2f748424af2ed6d2"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27265",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Origin of UCI initiators in Luxembourg",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/origin-of-uci-initiators-in-luxembourg/",
-      "published": "2026-11-30T05:00:31.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
-      "content_hash": "39a426039dee2145"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27174",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Number of UCIs",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/number-of-ucis/",
-      "published": "2026-11-30T05:00:17.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [
-        "UCITS"
-      ],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:18.762Z",
-      "content_hash": "dacb6fc976f9dc4f"
-    },
-    {
-      "id": "urn:regevent:v2:eba:node-20308",
-      "type": "guidance",
-      "regulator": "eba",
-      "jurisdiction": "EU",
-      "title": "EBA E-mail alert 27 November, 2026",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.eba.europa.eu/node/20308",
-      "published": "2026-11-27T16:00:03.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
-      "content_hash": "9e3644fad8a1e8c2"
     },
     {
       "id": "urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation",
@@ -435,7 +433,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "b6056e80f4df3e4d"
     },
     {
@@ -454,7 +452,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "ab9952ac01526071"
     },
     {
@@ -477,7 +475,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "471f272e0cffe853"
     },
     {
@@ -496,7 +494,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "832e5268ffa78353"
     },
     {
@@ -515,7 +513,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "4d6b2156139026ef"
     },
     {
@@ -534,7 +532,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "a9ec0ab2482a4163"
     },
     {
@@ -553,7 +551,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "98fd8e8aa372d7ac"
     },
     {
@@ -572,7 +570,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "1354b107d9e2acb2"
     },
     {
@@ -591,7 +589,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "638368db656dbe8b"
     },
     {
@@ -614,7 +612,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "625865e10706f028"
     },
     {
@@ -633,7 +631,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "88cea0b3535fcaf4"
     },
     {
@@ -652,7 +650,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "ad630c5212e7f3ee"
     },
     {
@@ -671,7 +669,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "733030adc4303d82"
     },
     {
@@ -694,7 +692,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "83124f2b8b132e50"
     },
     {
@@ -717,7 +715,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "0f46557c2c241047"
     },
     {
@@ -736,7 +734,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "2d34691a3380c2ca"
     },
     {
@@ -755,7 +753,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "2fa87b186b95c9c5"
     },
     {
@@ -774,7 +772,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "65fb2bd1c6637a02"
     },
     {
@@ -793,7 +791,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-11T23:36:13.451Z",
+      "retrieved_at": "2026-12-15T01:52:44.288Z",
       "content_hash": "4a9a8a90bd3f77d2"
     },
     {
@@ -812,7 +810,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-11T23:36:15.918Z",
+      "retrieved_at": "2026-12-15T01:52:46.547Z",
       "content_hash": "680fcc63e9bdc1dc"
     }
   ]
