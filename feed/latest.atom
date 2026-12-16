@@ -3,8 +3,24 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-16T02:23:19.516Z</updated>
+  <updated>2026-12-16T17:17:32.936Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20372</id>
+    <title>EBA E-mail alert 16 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20372"/>
+    <updated>2026-12-16T16:00:02.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130897</id>
+    <title>Opening of the Indian market to the distribution of Luxembourg investment funds</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/"/>
+    <updated>2026-12-16T09:40:40.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20368</id>
     <title>EBA E-mail alert 15 December, 2026</title>
@@ -154,22 +170,6 @@
     <author><name>CSSF</name></author>
     <category term="warning"/>
     <category term="investor-protection"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130607</id>
-    <title>Global situation of undertakings for collective investment at the end of October 2026</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/global-situation-of-undertakings-for-collective-investment-at-the-end-of-october-2026/"/>
-    <updated>2026-12-02T09:53:01.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20314</id>
-    <title>EBA E-mail alert 1 December, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20314"/>
-    <updated>2026-12-01T16:00:03.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
   </entry>
   <entry>
     <id>urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation</id>
