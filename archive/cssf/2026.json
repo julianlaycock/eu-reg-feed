@@ -1,8 +1,52 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-12-15T01:52:50.528Z",
+  "updated_at": "2026-12-16T02:23:19.406Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:cssf:p-130906",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning the website www.sogapa-sa.com",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-sogapa-sa-com/",
+      "published": "2026-12-15T15:04:50.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-16T02:23:18.619Z",
+      "content_hash": "a355e4fa08af4e7b",
+      "first_seen": "2026-12-16T02:23:18.619Z"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-130890",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning the website www.kinzey.com",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-kinzey-com/",
+      "published": "2026-12-15T12:11:44.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-16T02:23:18.619Z",
+      "content_hash": "dceb5bf69a9446d3",
+      "first_seen": "2026-12-16T02:23:18.619Z"
+    },
     {
       "id": "urn:regevent:v2:cssf:p-130848",
       "type": "guidance",

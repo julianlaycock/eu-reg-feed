@@ -3,8 +3,34 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-15T01:52:50.621Z</updated>
+  <updated>2026-12-16T02:23:19.516Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20368</id>
+    <title>EBA E-mail alert 15 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20368"/>
+    <updated>2026-12-15T16:00:03.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130906</id>
+    <title>Warning concerning the website www.sogapa-sa.com</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-sogapa-sa-com/"/>
+    <updated>2026-12-15T15:04:50.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="warning"/>
+    <category term="investor-protection"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-130890</id>
+    <title>Warning concerning the website www.kinzey.com</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-kinzey-com/"/>
+    <updated>2026-12-15T12:11:44.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="warning"/>
+    <category term="investor-protection"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20360</id>
     <title>EBA E-mail alert 14 December, 2026</title>
@@ -142,32 +168,6 @@
     <title>EBA E-mail alert 1 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20314"/>
     <updated>2026-12-01T16:00:03.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130585</id>
-    <title>Warning concerning fraudulent activities performed under the name of the Luxembourg company Arta Capital 3, LP</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-performed-under-the-name-of-the-luxembourg-company-arta-capital-3-lp/"/>
-    <updated>2026-12-01T13:07:37.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130560</id>
-    <title>Warning concerning the website www.frun-invest.com</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-frun-invest-com/"/>
-    <updated>2026-12-01T07:40:05.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20311</id>
-    <title>EBA E-mail alert 30 November, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20311"/>
-    <updated>2026-11-30T16:00:03.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>
