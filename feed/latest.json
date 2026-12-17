@@ -1,7 +1,7 @@
 {
   "schema": "https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/schema/regevent.schema.json",
   "version": "0.3.0",
-  "generated_at": "2026-12-16T17:17:32.791Z",
+  "generated_at": "2026-12-17T13:11:46.631Z",
   "total_events": 40,
   "total_errors": 0,
   "sources": [
@@ -9,19 +9,19 @@
       "regulator": "esma",
       "events": 20,
       "errors": [],
-      "fetched_at": "2026-12-16T17:17:27.136Z"
+      "fetched_at": "2026-12-17T13:11:41.119Z"
     },
     {
       "regulator": "eba",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-16T17:17:29.366Z"
+      "fetched_at": "2026-12-17T13:11:43.407Z"
     },
     {
       "regulator": "cssf",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-16T17:17:32.006Z"
+      "fetched_at": "2026-12-17T13:11:46.028Z"
     }
   ],
   "events": [
@@ -41,7 +41,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "865c7db1f9c9330c"
     },
     {
@@ -49,7 +49,7 @@
       "type": "guidance",
       "regulator": "cssf",
       "jurisdiction": "LU",
-      "title": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+      "title": "Distribution of Luxembourg Investment Funds in India through GIFT IFSC",
       "title_lang": "en",
       "summary": null,
       "url": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
@@ -60,8 +60,8 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
-      "content_hash": "fbc9af46317e2014"
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
+      "content_hash": "5c6829e68fccb21f"
     },
     {
       "id": "urn:regevent:v2:eba:node-20368",
@@ -79,7 +79,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "d2e29e8cb6884dc0"
     },
     {
@@ -100,7 +100,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "a355e4fa08af4e7b"
     },
     {
@@ -121,7 +121,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "dceb5bf69a9446d3"
     },
     {
@@ -140,7 +140,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "02cf33292a634a49"
     },
     {
@@ -159,7 +159,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "939aefcfab5f6f7b"
     },
     {
@@ -178,7 +178,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "af1b3f102e03f849"
     },
     {
@@ -201,7 +201,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "32a3386bcb7bbc6c"
     },
     {
@@ -220,7 +220,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "bf892765df8818c5"
     },
     {
@@ -241,7 +241,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "dda443d9dba1e5ba"
     },
     {
@@ -260,7 +260,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "a821e8c61c37ce65"
     },
     {
@@ -279,7 +279,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "6a923bac2624f7cc"
     },
     {
@@ -298,7 +298,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "faec391a152099dd"
     },
     {
@@ -317,7 +317,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "4f390833646100c6"
     },
     {
@@ -336,7 +336,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "34bd6e7bb0e9ec72"
     },
     {
@@ -355,7 +355,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "3d0ae447cc558d11"
     },
     {
@@ -374,7 +374,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "2667d88f7e4fad93"
     },
     {
@@ -393,7 +393,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "b25524c40e7b3c13"
     },
     {
@@ -414,7 +414,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
       "content_hash": "f1ee0d3abbcd6269"
     },
     {
@@ -433,7 +433,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "b6056e80f4df3e4d"
     },
     {
@@ -452,7 +452,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "ab9952ac01526071"
     },
     {
@@ -475,7 +475,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "471f272e0cffe853"
     },
     {
@@ -494,7 +494,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "832e5268ffa78353"
     },
     {
@@ -513,7 +513,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "4d6b2156139026ef"
     },
     {
@@ -532,7 +532,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "a9ec0ab2482a4163"
     },
     {
@@ -551,7 +551,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "98fd8e8aa372d7ac"
     },
     {
@@ -570,7 +570,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "1354b107d9e2acb2"
     },
     {
@@ -589,7 +589,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "638368db656dbe8b"
     },
     {
@@ -612,7 +612,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "625865e10706f028"
     },
     {
@@ -631,7 +631,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "88cea0b3535fcaf4"
     },
     {
@@ -650,7 +650,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "ad630c5212e7f3ee"
     },
     {
@@ -669,7 +669,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "733030adc4303d82"
     },
     {
@@ -692,7 +692,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "83124f2b8b132e50"
     },
     {
@@ -715,7 +715,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "0f46557c2c241047"
     },
     {
@@ -734,7 +734,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "2d34691a3380c2ca"
     },
     {
@@ -753,7 +753,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "2fa87b186b95c9c5"
     },
     {
@@ -772,7 +772,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "65fb2bd1c6637a02"
     },
     {
@@ -791,7 +791,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-16T17:17:27.136Z",
+      "retrieved_at": "2026-12-17T13:11:41.119Z",
       "content_hash": "4a9a8a90bd3f77d2"
     },
     {
@@ -810,7 +810,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:29.366Z",
+      "retrieved_at": "2026-12-17T13:11:43.407Z",
       "content_hash": "680fcc63e9bdc1dc"
     }
   ]

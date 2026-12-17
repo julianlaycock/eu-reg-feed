@@ -3,7 +3,7 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-16T17:17:32.936Z</updated>
+  <updated>2026-12-17T13:11:46.749Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
   <entry>
     <id>urn:regevent:v2:eba:node-20372</id>
@@ -15,7 +15,7 @@
   </entry>
   <entry>
     <id>urn:regevent:v2:cssf:p-130897</id>
-    <title>Opening of the Indian market to the distribution of Luxembourg investment funds</title>
+    <title>Distribution of Luxembourg Investment Funds in India through GIFT IFSC</title>
     <link rel="alternate" href="https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/"/>
     <updated>2026-12-16T09:40:40.000Z</updated>
     <author><name>CSSF</name></author>

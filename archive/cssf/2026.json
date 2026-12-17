@@ -1,14 +1,14 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-12-16T17:17:32.803Z",
+  "updated_at": "2026-12-17T13:11:46.639Z",
   "events": [
     {
       "id": "urn:regevent:v2:cssf:p-130897",
       "type": "guidance",
       "regulator": "cssf",
       "jurisdiction": "LU",
-      "title": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+      "title": "Distribution of Luxembourg Investment Funds in India through GIFT IFSC",
       "title_lang": "en",
       "summary": null,
       "url": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
@@ -19,9 +19,17 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-16T17:17:32.006Z",
-      "content_hash": "fbc9af46317e2014",
-      "first_seen": "2026-12-16T17:17:32.006Z"
+      "retrieved_at": "2026-12-17T13:11:46.028Z",
+      "content_hash": "5c6829e68fccb21f",
+      "first_seen": "2026-12-16T17:17:32.006Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-12-16T17:17:32.006Z",
+          "content_hash": "fbc9af46317e2014",
+          "title": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+          "summary": null
+        }
+      ]
     },
     {
       "id": "urn:regevent:v2:cssf:p-130906",
