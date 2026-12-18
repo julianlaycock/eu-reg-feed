@@ -3,8 +3,41 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-17T13:11:46.749Z</updated>
+  <updated>2026-12-18T12:52:00.281Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131137</id>
+    <title>Planned 2027 AML/CFT Data Collection</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/"/>
+    <updated>2026-12-17T16:13:06.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+    <category term="AML"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20375</id>
+    <title>EBA E-mail alert 17 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20375"/>
+    <updated>2026-12-17T16:00:02.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131132</id>
+    <title>Questionnaire on Artificial Intelligence</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/questionnaire-on-artificial-intelligence/"/>
+    <updated>2026-12-17T15:58:27.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131021</id>
+    <title>Voluntary carbon credits: indirect investment in development projects and direct ownership – Accounting considerations under LUX GAAP and LUX GAAP – JV (only in French)</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/voluntary-carbon-credits-indirect-investment-in-development-projects-and-direct-ownership-accounting-considerations-under-lux-gaap-and-lux-gaap-jv/"/>
+    <updated>2026-12-17T13:06:22.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20372</id>
     <title>EBA E-mail alert 16 December, 2026</title>
@@ -89,15 +122,6 @@
     <category term="guidance"/>
   </entry>
   <entry>
-    <id>urn:regevent:v2:cssf:p-130810</id>
-    <title>Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-caixabank-wealth-management-luxembourg-s-a/"/>
-    <updated>2026-12-11T14:17:30.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
-  </entry>
-  <entry>
     <id>urn:regevent:v2:esma:call-evidence-supporting-assessment-effectivenes-0cec3e6e</id>
     <title>Call for evidence for supporting the assessment of the effectiveness of the Active Account Requirement</title>
     <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/call-evidence-supporting-assessment-effectiveness-active-account"/>
@@ -145,31 +169,6 @@
     <updated>2026-12-03T16:00:02.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20317</id>
-    <title>EBA E-mail alert 2 December, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20317"/>
-    <updated>2026-12-02T16:00:03.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130632</id>
-    <title>The CEAOB released its inaugural Inspection Report</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/the-ceaob-released-its-inaugural-inspection-report/"/>
-    <updated>2026-12-02T14:54:58.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130611</id>
-    <title>Warning concerning the fraudulent activities carried out by Financial Coins Opportunities</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-financial-coins-opportunities/"/>
-    <updated>2026-12-02T10:08:15.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
   </entry>
   <entry>
     <id>urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation</id>
