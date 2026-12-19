@@ -1,7 +1,7 @@
 {
   "schema": "https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/schema/regevent.schema.json",
   "version": "0.3.0",
-  "generated_at": "2026-12-18T12:52:00.177Z",
+  "generated_at": "2026-12-19T12:15:57.188Z",
   "total_events": 40,
   "total_errors": 0,
   "sources": [
@@ -9,22 +9,60 @@
       "regulator": "esma",
       "events": 20,
       "errors": [],
-      "fetched_at": "2026-12-18T12:51:55.107Z"
+      "fetched_at": "2026-12-19T12:15:51.231Z"
     },
     {
       "regulator": "eba",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-18T12:51:57.191Z"
+      "fetched_at": "2026-12-19T12:15:53.463Z"
     },
     {
       "regulator": "cssf",
       "events": 10,
       "errors": [],
-      "fetched_at": "2026-12-18T12:51:59.692Z"
+      "fetched_at": "2026-12-19T12:15:56.311Z"
     }
   ],
   "events": [
+    {
+      "id": "urn:regevent:v2:eba:node-20379",
+      "type": "guidance",
+      "regulator": "eba",
+      "jurisdiction": "EU",
+      "title": "EBA E-mail alert 18 December, 2026",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.eba.europa.eu/node/20379",
+      "published": "2026-12-18T16:00:03.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
+      "content_hash": "b71db3548ba8be7a"
+    },
+    {
+      "id": "urn:regevent:v2:esma:consultation-csdr-guidelines-csd-participants-de-d36f0602",
+      "type": "consultation",
+      "regulator": "esma",
+      "jurisdiction": "EU",
+      "title": "Consultation on CSDR Guidelines on CSD participants default rules and procedures",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.esma.europa.eu/press-news/consultations/consultation-csdr-guidelines-csd-participants-default-rules-and-procedures",
+      "published": "2026-12-18T00:00:00.000Z",
+      "effective_date": null,
+      "response_deadline": "2027-02-12",
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "open",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
+      "content_hash": "e45ab33e270139c8"
+    },
     {
       "id": "urn:regevent:v2:cssf:p-131137",
       "type": "guidance",
@@ -43,7 +81,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "1376cdac5b0a40b1"
     },
     {
@@ -62,7 +100,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "ef5e0d432f3e7001"
     },
     {
@@ -81,7 +119,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "899790a54e445f5a"
     },
     {
@@ -100,7 +138,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "ca9b177643bf660f"
     },
     {
@@ -119,7 +157,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "865c7db1f9c9330c"
     },
     {
@@ -138,7 +176,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "5c6829e68fccb21f"
     },
     {
@@ -157,7 +195,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "d2e29e8cb6884dc0"
     },
     {
@@ -178,7 +216,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "a355e4fa08af4e7b"
     },
     {
@@ -199,7 +237,7 @@
       ],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "dceb5bf69a9446d3"
     },
     {
@@ -218,7 +256,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "02cf33292a634a49"
     },
     {
@@ -237,7 +275,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "939aefcfab5f6f7b"
     },
     {
@@ -256,7 +294,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "af1b3f102e03f849"
     },
     {
@@ -279,7 +317,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "32a3386bcb7bbc6c"
     },
     {
@@ -298,7 +336,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:59.692Z",
+      "retrieved_at": "2026-12-19T12:15:56.311Z",
       "content_hash": "bf892765df8818c5"
     },
     {
@@ -317,7 +355,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "a821e8c61c37ce65"
     },
     {
@@ -336,7 +374,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "6a923bac2624f7cc"
     },
     {
@@ -355,7 +393,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "faec391a152099dd"
     },
     {
@@ -374,7 +412,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "4f390833646100c6"
     },
     {
@@ -393,27 +431,8 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "34bd6e7bb0e9ec72"
-    },
-    {
-      "id": "urn:regevent:v2:eba:node-20323",
-      "type": "guidance",
-      "regulator": "eba",
-      "jurisdiction": "EU",
-      "title": "EBA E-mail alert 3 December, 2026",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.eba.europa.eu/node/20323",
-      "published": "2026-12-03T16:00:02.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
-      "content_hash": "3d0ae447cc558d11"
     },
     {
       "id": "urn:regevent:v2:esma:call-evidence-ccp-collateral-tokenisation",
@@ -431,7 +450,7 @@
       "tags": [],
       "attachments": [],
       "status": "open",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "b6056e80f4df3e4d"
     },
     {
@@ -450,7 +469,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "ab9952ac01526071"
     },
     {
@@ -473,7 +492,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "471f272e0cffe853"
     },
     {
@@ -492,7 +511,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "832e5268ffa78353"
     },
     {
@@ -511,7 +530,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "4d6b2156139026ef"
     },
     {
@@ -530,7 +549,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "a9ec0ab2482a4163"
     },
     {
@@ -549,7 +568,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "98fd8e8aa372d7ac"
     },
     {
@@ -568,7 +587,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "1354b107d9e2acb2"
     },
     {
@@ -587,7 +606,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "638368db656dbe8b"
     },
     {
@@ -610,7 +629,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "625865e10706f028"
     },
     {
@@ -629,7 +648,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "88cea0b3535fcaf4"
     },
     {
@@ -648,7 +667,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "ad630c5212e7f3ee"
     },
     {
@@ -667,7 +686,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "733030adc4303d82"
     },
     {
@@ -690,7 +709,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "83124f2b8b132e50"
     },
     {
@@ -713,7 +732,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "0f46557c2c241047"
     },
     {
@@ -732,7 +751,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "2d34691a3380c2ca"
     },
     {
@@ -751,7 +770,7 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "2fa87b186b95c9c5"
     },
     {
@@ -770,27 +789,8 @@
       "tags": [],
       "attachments": [],
       "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
       "content_hash": "65fb2bd1c6637a02"
-    },
-    {
-      "id": "urn:regevent:v2:esma:consultation-methodology-calculation-market-capi-675dcef1",
-      "type": "consultation",
-      "regulator": "esma",
-      "jurisdiction": "EU",
-      "title": "Consultation on the Methodology for the calculation of market capitalisation",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.esma.europa.eu/press-news/consultations/consultation-methodology-calculation-market-capitalisation",
-      "published": "2025-06-19T00:00:00.000Z",
-      "effective_date": null,
-      "response_deadline": "2025-07-25",
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "closed",
-      "retrieved_at": "2026-12-18T12:51:55.107Z",
-      "content_hash": "4a9a8a90bd3f77d2"
     },
     {
       "id": "urn:regevent:v2:eba:node-17072",
@@ -808,7 +808,7 @@
       "tags": [],
       "attachments": [],
       "status": "unknown",
-      "retrieved_at": "2026-12-18T12:51:57.191Z",
+      "retrieved_at": "2026-12-19T12:15:53.463Z",
       "content_hash": "680fcc63e9bdc1dc"
     }
   ]

@@ -3,8 +3,25 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-18T12:52:00.281Z</updated>
+  <updated>2026-12-19T12:15:57.307Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20379</id>
+    <title>EBA E-mail alert 18 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20379"/>
+    <updated>2026-12-18T16:00:03.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:esma:consultation-csdr-guidelines-csd-participants-de-d36f0602</id>
+    <title>Consultation on CSDR Guidelines on CSD participants default rules and procedures</title>
+    <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/consultation-csdr-guidelines-csd-participants-default-rules-and-procedures"/>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <author><name>ESMA</name></author>
+    <category term="consultation"/>
+    <summary>Response deadline: 2027-02-12 (open)</summary>
+  </entry>
   <entry>
     <id>urn:regevent:v2:cssf:p-131137</id>
     <title>Planned 2027 AML/CFT Data Collection</title>
@@ -159,14 +176,6 @@
     <title>EBA E-mail alert 4 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20328"/>
     <updated>2026-12-04T16:00:02.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20323</id>
-    <title>EBA E-mail alert 3 December, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20323"/>
-    <updated>2026-12-03T16:00:02.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>
@@ -351,15 +360,6 @@ Response deadline: 2025-09-21 (closed)</summary>
     <category term="consultation"/>
     <summary>Responses published
 Response deadline: 2025-09-19 (closed)</summary>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:esma:consultation-methodology-calculation-market-capi-675dcef1</id>
-    <title>Consultation on the Methodology for the calculation of market capitalisation</title>
-    <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/consultation-methodology-calculation-market-capitalisation"/>
-    <updated>2025-06-19T00:00:00.000Z</updated>
-    <author><name>ESMA</name></author>
-    <category term="consultation"/>
-    <summary>Response deadline: 2025-07-25 (closed)</summary>
   </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-17072</id>

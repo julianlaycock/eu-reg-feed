@@ -1,8 +1,28 @@
 {
   "regulator": "esma",
   "year": 2026,
-  "updated_at": "2026-12-11T23:36:19.753Z",
+  "updated_at": "2026-12-19T12:15:57.198Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:esma:consultation-csdr-guidelines-csd-participants-de-d36f0602",
+      "type": "consultation",
+      "regulator": "esma",
+      "jurisdiction": "EU",
+      "title": "Consultation on CSDR Guidelines on CSD participants default rules and procedures",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.esma.europa.eu/press-news/consultations/consultation-csdr-guidelines-csd-participants-default-rules-and-procedures",
+      "published": "2026-12-18T00:00:00.000Z",
+      "effective_date": null,
+      "response_deadline": "2027-02-12",
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "open",
+      "retrieved_at": "2026-12-19T12:15:51.231Z",
+      "content_hash": "e45ab33e270139c8",
+      "first_seen": "2026-12-19T12:15:51.231Z"
+    },
     {
       "id": "urn:regevent:v2:esma:call-evidence-supporting-assessment-effectivenes-0cec3e6e",
       "type": "consultation",
