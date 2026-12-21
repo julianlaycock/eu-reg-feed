@@ -1,8 +1,274 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-12-18T12:52:00.185Z",
+  "updated_at": "2026-12-21T15:30:27.573Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:cssf:p-131245",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Legal Reporting for EPs, EMEs and CASPs &#8211; Procedure soon available on the eDesk PREPROD platform",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/legal-reporting-for-eps-emes-and-casps-procedure-soon-available-on-the-edesk-preprod-platform/",
+      "published": "2026-12-21T13:59:51.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "b00153c443b4ffdd",
+      "first_seen": "2026-12-21T15:30:26.722Z"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-131238",
+      "type": "warning",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Warning concerning the website www.mistral-hldg-gestion.com",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-mistral-hldg-gestion-com/",
+      "published": "2026-12-21T13:55:18.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "investor-protection"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "64f6a906717ed668",
+      "first_seen": "2026-12-21T15:30:26.722Z"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-131170",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "List of companies compliant with the provisions of the Law of 19 December 2025 setting a quantitative objective with respect to gender balance among directors of listed companies (only in French)",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/list-of-companies-compliant-with-the-provisions-of-the-law-of-19-december-2025-setting-a-quantitative-objective-with-respect-to-gender-balance-among-directors-of-listed-companies/",
+      "published": "2026-12-21T07:55:25.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "f9b89ed4f5989cda",
+      "first_seen": "2026-12-21T15:30:26.722Z"
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27780",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/issuers-of-securities-whose-home-member-state-is-luxembourg-pursuant-to-the-law-of-11-january-2008/",
+      "published": "2026-12-21T05:00:55.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "18e2d02a5054d028",
+      "first_seen": "2026-09-17T11:45:08.775Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-11-16T15:51:56.088Z",
+          "content_hash": "d0aa41cde37f6296",
+          "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-10-16T11:27:52.387Z",
+          "content_hash": "59d9d25d0a384f80",
+          "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-17T11:45:08.775Z",
+          "content_hash": "fd0281e38991bf0c",
+          "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27765",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Notifications sent by the CSSF to the competent authorities of other EEA Member States",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/notifications-sent-by-the-cssf-to-the-competent-authorities-of-other-eea-member-states/",
+      "published": "2026-12-21T05:00:53.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "fec12647fe56ca31",
+      "first_seen": "2026-09-17T11:45:08.775Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-11-06T14:19:42.743Z",
+          "content_hash": "076ff11c34ee93a9",
+          "title": "Notifications sent by the CSSF to the competent authorities of other EEA Member States",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-17T11:45:08.775Z",
+          "content_hash": "29c697d90a096afc",
+          "title": "Notifications sent by the CSSF to the competent authorities of other EEA Member States",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-26359",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Development of the bank&#8217;s balance sheet total",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/development-of-the-banks-balance-sheet-total/",
+      "published": "2026-12-21T05:00:39.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "259ba14171f462a3",
+      "first_seen": "2026-09-17T11:45:08.775Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-09-17T11:45:08.775Z",
+          "content_hash": "2502ea485c0a466b",
+          "title": "Development of the bank&#8217;s balance sheet total",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-26502",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Quarterly development of employment in banks",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/quarterly-development-of-employment-in-banks/",
+      "published": "2026-12-21T05:00:38.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "f9a40edf554bff78",
+      "first_seen": "2026-09-17T11:45:08.775Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-09-17T11:45:08.775Z",
+          "content_hash": "97718f0d44a83832",
+          "title": "Quarterly development of employment in banks",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27754",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Notifications received by the CSSF from the competent authorities of other EEA Member States",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/notifications-received-by-the-cssf-from-the-competent-authorities-of-other-eea-member-states/",
+      "published": "2026-12-21T05:00:34.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "9c86b9b84c0f1964",
+      "first_seen": "2026-09-17T11:45:08.775Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-10-16T11:27:52.387Z",
+          "content_hash": "3e2d1e07c595b8c9",
+          "title": "Notifications received by the CSSF from the competent authorities of other EEA Member States",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-17T11:45:08.775Z",
+          "content_hash": "3e1d7381603186cd",
+          "title": "Notifications received by the CSSF from the competent authorities of other EEA Member States",
+          "summary": null
+        }
+      ]
+    },
+    {
+      "id": "urn:regevent:v2:cssf:p-27731",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "CSSF approvals of prospectuses",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/cssf-approvals/",
+      "published": "2026-12-21T05:00:29.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-21T15:30:26.722Z",
+      "content_hash": "757465307b18ad79",
+      "first_seen": "2026-09-17T11:45:08.775Z",
+      "revisions": [
+        {
+          "retrieved_at": "2026-11-06T14:19:42.743Z",
+          "content_hash": "4802dca368890a24",
+          "title": "CSSF approvals of prospectuses",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-10-16T11:27:52.387Z",
+          "content_hash": "480eabd83c77d575",
+          "title": "CSSF approvals of prospectuses",
+          "summary": null
+        },
+        {
+          "retrieved_at": "2026-09-17T11:45:08.775Z",
+          "content_hash": "2d965169f722a2c2",
+          "title": "CSSF approvals of prospectuses",
+          "summary": null
+        }
+      ]
+    },
     {
       "id": "urn:regevent:v2:cssf:p-131137",
       "type": "guidance",
@@ -790,40 +1056,6 @@
       "first_seen": "2026-11-16T15:51:56.088Z"
     },
     {
-      "id": "urn:regevent:v2:cssf:p-27780",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/issuers-of-securities-whose-home-member-state-is-luxembourg-pursuant-to-the-law-of-11-january-2008/",
-      "published": "2026-11-16T05:00:55.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-11-16T15:51:56.088Z",
-      "content_hash": "d0aa41cde37f6296",
-      "first_seen": "2026-09-17T11:45:08.775Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-10-16T11:27:52.387Z",
-          "content_hash": "59d9d25d0a384f80",
-          "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
-          "summary": null
-        },
-        {
-          "retrieved_at": "2026-09-17T11:45:08.775Z",
-          "content_hash": "fd0281e38991bf0c",
-          "title": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
-          "summary": null
-        }
-      ]
-    },
-    {
       "id": "urn:regevent:v2:cssf:p-130118",
       "type": "warning",
       "regulator": "cssf",
@@ -954,68 +1186,6 @@
       "retrieved_at": "2026-11-05T14:42:30.825Z",
       "content_hash": "6810e6911bbe4d32",
       "first_seen": "2026-11-05T14:42:30.825Z"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27765",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Notifications sent by the CSSF to the competent authorities of other EEA Member States",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/notifications-sent-by-the-cssf-to-the-competent-authorities-of-other-eea-member-states/",
-      "published": "2026-11-05T05:00:53.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-11-06T14:19:42.743Z",
-      "content_hash": "076ff11c34ee93a9",
-      "first_seen": "2026-09-17T11:45:08.775Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-17T11:45:08.775Z",
-          "content_hash": "29c697d90a096afc",
-          "title": "Notifications sent by the CSSF to the competent authorities of other EEA Member States",
-          "summary": null
-        }
-      ]
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27731",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "CSSF approvals of prospectuses",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/11/cssf-approvals/",
-      "published": "2026-11-05T05:00:29.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-11-06T14:19:42.743Z",
-      "content_hash": "4802dca368890a24",
-      "first_seen": "2026-09-17T11:45:08.775Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-10-16T11:27:52.387Z",
-          "content_hash": "480eabd83c77d575",
-          "title": "CSSF approvals of prospectuses",
-          "summary": null
-        },
-        {
-          "retrieved_at": "2026-09-17T11:45:08.775Z",
-          "content_hash": "2d965169f722a2c2",
-          "title": "CSSF approvals of prospectuses",
-          "summary": null
-        }
-      ]
     },
     {
       "id": "urn:regevent:v2:cssf:p-129905",
@@ -1248,34 +1418,6 @@
       "retrieved_at": "2026-10-19T13:22:01.015Z",
       "content_hash": "ab15cdf741b3e5c9",
       "first_seen": "2026-10-19T13:22:01.015Z"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-27754",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Notifications received by the CSSF from the competent authorities of other EEA Member States",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/10/notifications-received-by-the-cssf-from-the-competent-authorities-of-other-eea-member-states/",
-      "published": "2026-10-16T04:00:34.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-10-16T11:27:52.387Z",
-      "content_hash": "3e2d1e07c595b8c9",
-      "first_seen": "2026-09-17T11:45:08.775Z",
-      "revisions": [
-        {
-          "retrieved_at": "2026-09-17T11:45:08.775Z",
-          "content_hash": "3e1d7381603186cd",
-          "title": "Notifications received by the CSSF from the competent authorities of other EEA Member States",
-          "summary": null
-        }
-      ]
     },
     {
       "id": "urn:regevent:v2:cssf:p-129451",
@@ -1702,46 +1844,6 @@
       "retrieved_at": "2026-09-18T11:18:43.682Z",
       "content_hash": "312cb1b7dbec8e6d",
       "first_seen": "2026-09-18T11:18:43.682Z"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-26359",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Development of the bank&#8217;s balance sheet total",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/09/development-of-the-banks-balance-sheet-total/",
-      "published": "2026-09-17T04:00:39.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-09-17T11:45:08.775Z",
-      "content_hash": "2502ea485c0a466b",
-      "first_seen": "2026-09-17T11:45:08.775Z"
-    },
-    {
-      "id": "urn:regevent:v2:cssf:p-26502",
-      "type": "guidance",
-      "regulator": "cssf",
-      "jurisdiction": "LU",
-      "title": "Quarterly development of employment in banks",
-      "title_lang": "en",
-      "summary": null,
-      "url": "https://www.cssf.lu/en/2026/09/quarterly-development-of-employment-in-banks/",
-      "published": "2026-09-17T04:00:38.000Z",
-      "effective_date": null,
-      "response_deadline": null,
-      "affected_legislation": [],
-      "tags": [],
-      "attachments": [],
-      "status": "unknown",
-      "retrieved_at": "2026-09-17T11:45:08.775Z",
-      "content_hash": "97718f0d44a83832",
-      "first_seen": "2026-09-17T11:45:08.775Z"
     },
     {
       "id": "urn:regevent:v2:cssf:p-128662",

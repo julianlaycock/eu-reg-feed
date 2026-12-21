@@ -3,8 +3,90 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-19T12:15:57.307Z</updated>
+  <updated>2026-12-21T15:30:27.673Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131245</id>
+    <title>Legal Reporting for EPs, EMEs and CASPs &amp;#8211; Procedure soon available on the eDesk PREPROD platform</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/legal-reporting-for-eps-emes-and-casps-procedure-soon-available-on-the-edesk-preprod-platform/"/>
+    <updated>2026-12-21T13:59:51.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131238</id>
+    <title>Warning concerning the website www.mistral-hldg-gestion.com</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-mistral-hldg-gestion-com/"/>
+    <updated>2026-12-21T13:55:18.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="warning"/>
+    <category term="investor-protection"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131170</id>
+    <title>List of companies compliant with the provisions of the Law of 19 December 2025 setting a quantitative objective with respect to gender balance among directors of listed companies (only in French)</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/list-of-companies-compliant-with-the-provisions-of-the-law-of-19-december-2025-setting-a-quantitative-objective-with-respect-to-gender-balance-among-directors-of-listed-companies/"/>
+    <updated>2026-12-21T07:55:25.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-27780</id>
+    <title>Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/issuers-of-securities-whose-home-member-state-is-luxembourg-pursuant-to-the-law-of-11-january-2008/"/>
+    <updated>2026-12-21T05:00:55.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-27765</id>
+    <title>Notifications sent by the CSSF to the competent authorities of other EEA Member States</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/notifications-sent-by-the-cssf-to-the-competent-authorities-of-other-eea-member-states/"/>
+    <updated>2026-12-21T05:00:53.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-26359</id>
+    <title>Development of the bank&amp;#8217;s balance sheet total</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/development-of-the-banks-balance-sheet-total/"/>
+    <updated>2026-12-21T05:00:39.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-26502</id>
+    <title>Quarterly development of employment in banks</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/quarterly-development-of-employment-in-banks/"/>
+    <updated>2026-12-21T05:00:38.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-27754</id>
+    <title>Notifications received by the CSSF from the competent authorities of other EEA Member States</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/notifications-received-by-the-cssf-from-the-competent-authorities-of-other-eea-member-states/"/>
+    <updated>2026-12-21T05:00:34.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-27731</id>
+    <title>CSSF approvals of prospectuses</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/cssf-approvals/"/>
+    <updated>2026-12-21T05:00:29.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:esma:consultation-resolution-college-functioning-and-65cbe2b3</id>
+    <title>Consultation on the resolution college functioning and content of resolution plans</title>
+    <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/consultation-resolution-college-functioning-and-content-resolution-plans"/>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <author><name>ESMA</name></author>
+    <category term="consultation"/>
+    <summary>Response deadline: 2027-02-19 (open)</summary>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20379</id>
     <title>EBA E-mail alert 18 December, 2026</title>
@@ -40,35 +122,11 @@
     <category term="guidance"/>
   </entry>
   <entry>
-    <id>urn:regevent:v2:cssf:p-131132</id>
-    <title>Questionnaire on Artificial Intelligence</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/questionnaire-on-artificial-intelligence/"/>
-    <updated>2026-12-17T15:58:27.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-131021</id>
-    <title>Voluntary carbon credits: indirect investment in development projects and direct ownership – Accounting considerations under LUX GAAP and LUX GAAP – JV (only in French)</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/voluntary-carbon-credits-indirect-investment-in-development-projects-and-direct-ownership-accounting-considerations-under-lux-gaap-and-lux-gaap-jv/"/>
-    <updated>2026-12-17T13:06:22.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
     <id>urn:regevent:v2:eba:node-20372</id>
     <title>EBA E-mail alert 16 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20372"/>
     <updated>2026-12-16T16:00:02.000Z</updated>
     <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130897</id>
-    <title>Distribution of Luxembourg Investment Funds in India through GIFT IFSC</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/"/>
-    <updated>2026-12-16T09:40:40.000Z</updated>
-    <author><name>CSSF</name></author>
     <category term="guidance"/>
   </entry>
   <entry>
@@ -80,62 +138,11 @@
     <category term="guidance"/>
   </entry>
   <entry>
-    <id>urn:regevent:v2:cssf:p-130906</id>
-    <title>Warning concerning the website www.sogapa-sa.com</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-sogapa-sa-com/"/>
-    <updated>2026-12-15T15:04:50.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130890</id>
-    <title>Warning concerning the website www.kinzey.com</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-kinzey-com/"/>
-    <updated>2026-12-15T12:11:44.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="warning"/>
-    <category term="investor-protection"/>
-  </entry>
-  <entry>
     <id>urn:regevent:v2:eba:node-20360</id>
     <title>EBA E-mail alert 14 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20360"/>
     <updated>2026-12-14T16:00:03.000Z</updated>
     <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130848</id>
-    <title>Profit and loss account of credit institutions as at 30 September 2026 (only in French)</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/profit-and-loss-account-of-credit-institutions-as-at-30-september-2026/"/>
-    <updated>2026-12-14T15:01:17.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130840</id>
-    <title>Multiple Critical and High-Severity Vulnerabilities Affecting Microsoft IIS, ASP.NET, HTTP.sys and Exchange Server</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/multiple-critical-and-high-severity-vulnerabilities-affecting-microsoft-iis-asp-net-http-sys-and-exchange-server/"/>
-    <updated>2026-12-14T12:37:06.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-130828</id>
-    <title>DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/"/>
-    <updated>2026-12-14T08:02:36.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-    <summary>Legislation: DORA (Regulation (EU) 2022/2554)</summary>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:cssf:p-26418</id>
-    <title>Structure of assets and liabilities of banks</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/structure-of-assets-and-liabilities-of-banks/"/>
-    <updated>2026-12-14T05:00:46.000Z</updated>
-    <author><name>CSSF</name></author>
     <category term="guidance"/>
   </entry>
   <entry>
@@ -350,16 +357,6 @@ Response deadline: 2025-09-08 (closed)</summary>
     <category term="consultation"/>
     <summary>Responses published
 Response deadline: 2025-09-21 (closed)</summary>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:esma:call-evidence-comprehensive-approach-simplificat-643b3504</id>
-    <title>Call for evidence on a comprehensive approach for the simplification of financial transaction reporting</title>
-    <link rel="alternate" href="https://www.esma.europa.eu/press-news/consultations/call-evidence-comprehensive-approach-simplification-financial-transaction"/>
-    <updated>2025-06-23T00:00:00.000Z</updated>
-    <author><name>ESMA</name></author>
-    <category term="consultation"/>
-    <summary>Responses published
-Response deadline: 2025-09-19 (closed)</summary>
   </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-17072</id>

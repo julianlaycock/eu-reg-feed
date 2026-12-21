@@ -1,8 +1,28 @@
 {
   "regulator": "esma",
   "year": 2026,
-  "updated_at": "2026-12-19T12:15:57.198Z",
+  "updated_at": "2026-12-21T15:30:27.575Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:esma:consultation-resolution-college-functioning-and-65cbe2b3",
+      "type": "consultation",
+      "regulator": "esma",
+      "jurisdiction": "EU",
+      "title": "Consultation on the resolution college functioning and content of resolution plans",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.esma.europa.eu/press-news/consultations/consultation-resolution-college-functioning-and-content-resolution-plans",
+      "published": "2026-12-21T00:00:00.000Z",
+      "effective_date": null,
+      "response_deadline": "2027-02-19",
+      "affected_legislation": [],
+      "tags": [],
+      "attachments": [],
+      "status": "open",
+      "retrieved_at": "2026-12-21T15:30:21.507Z",
+      "content_hash": "5ef7936bd9df72cc",
+      "first_seen": "2026-12-21T15:30:21.507Z"
+    },
     {
       "id": "urn:regevent:v2:esma:consultation-csdr-guidelines-csd-participants-de-d36f0602",
       "type": "consultation",
