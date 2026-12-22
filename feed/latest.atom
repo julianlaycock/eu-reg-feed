@@ -3,8 +3,16 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-21T15:30:27.673Z</updated>
+  <updated>2026-12-22T14:08:03.804Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20383</id>
+    <title>EBA E-mail alert 21 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20383"/>
+    <updated>2026-12-21T16:00:03.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:cssf:p-131245</id>
     <title>Legal Reporting for EPs, EMEs and CASPs &amp;#8211; Procedure soon available on the eDesk PREPROD platform</title>
@@ -175,14 +183,6 @@
     <title>EBA E-mail alert 7 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20335"/>
     <updated>2026-12-07T16:00:03.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20328</id>
-    <title>EBA E-mail alert 4 December, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20328"/>
-    <updated>2026-12-04T16:00:02.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>
