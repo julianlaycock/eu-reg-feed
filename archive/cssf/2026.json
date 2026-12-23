@@ -1,8 +1,30 @@
 {
   "regulator": "cssf",
   "year": 2026,
-  "updated_at": "2026-12-21T15:30:27.573Z",
+  "updated_at": "2026-12-23T13:54:07.877Z",
   "events": [
+    {
+      "id": "urn:regevent:v2:cssf:p-131305",
+      "type": "guidance",
+      "regulator": "cssf",
+      "jurisdiction": "LU",
+      "title": "Amendment of Circulars CSSF 21/789 and CSSF 21/790 relating to the self-assessment questionnaire, management letter and separate report for IFMs and UCIs",
+      "title_lang": "en",
+      "summary": null,
+      "url": "https://www.cssf.lu/en/2026/12/amendment-of-circulars-cssf-21-789-and-21-790-relating-to-the-self-assessment-questionnaire-management-letter-and-separate-report-for-ifms-and-ucis/",
+      "published": "2026-12-22T14:56:12.000Z",
+      "effective_date": null,
+      "response_deadline": null,
+      "affected_legislation": [],
+      "tags": [
+        "UCITS"
+      ],
+      "attachments": [],
+      "status": "unknown",
+      "retrieved_at": "2026-12-23T13:54:07.193Z",
+      "content_hash": "e87fe4b3c15d7c3f",
+      "first_seen": "2026-12-23T13:54:07.193Z"
+    },
     {
       "id": "urn:regevent:v2:cssf:p-131245",
       "type": "guidance",

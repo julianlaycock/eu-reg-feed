@@ -3,8 +3,25 @@
   <title>eu-reg-feed — EU regulatory change events</title>
   <id>https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom</id>
   <link rel="self" href="https://raw.githubusercontent.com/julianlaycock/eu-reg-feed/main/feed/latest.atom"/>
-  <updated>2026-12-22T14:08:03.804Z</updated>
+  <updated>2026-12-23T13:54:08.023Z</updated>
   <generator version="0.3.0">eu-reg-feed</generator>
+  <entry>
+    <id>urn:regevent:v2:eba:node-20394</id>
+    <title>EBA E-mail alert 22 December, 2026</title>
+    <link rel="alternate" href="https://www.eba.europa.eu/node/20394"/>
+    <updated>2026-12-22T16:00:03.000Z</updated>
+    <author><name>EBA</name></author>
+    <category term="guidance"/>
+  </entry>
+  <entry>
+    <id>urn:regevent:v2:cssf:p-131305</id>
+    <title>Amendment of Circulars CSSF 21/789 and CSSF 21/790 relating to the self-assessment questionnaire, management letter and separate report for IFMs and UCIs</title>
+    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/amendment-of-circulars-cssf-21-789-and-21-790-relating-to-the-self-assessment-questionnaire-management-letter-and-separate-report-for-ifms-and-ucis/"/>
+    <updated>2026-12-22T14:56:12.000Z</updated>
+    <author><name>CSSF</name></author>
+    <category term="guidance"/>
+    <category term="UCITS"/>
+  </entry>
   <entry>
     <id>urn:regevent:v2:eba:node-20383</id>
     <title>EBA E-mail alert 21 December, 2026</title>
@@ -113,15 +130,6 @@
     <summary>Response deadline: 2027-02-12 (open)</summary>
   </entry>
   <entry>
-    <id>urn:regevent:v2:cssf:p-131137</id>
-    <title>Planned 2027 AML/CFT Data Collection</title>
-    <link rel="alternate" href="https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/"/>
-    <updated>2026-12-17T16:13:06.000Z</updated>
-    <author><name>CSSF</name></author>
-    <category term="guidance"/>
-    <category term="AML"/>
-  </entry>
-  <entry>
     <id>urn:regevent:v2:eba:node-20375</id>
     <title>EBA E-mail alert 17 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20375"/>
@@ -175,14 +183,6 @@
     <title>EBA E-mail alert 8 December, 2026</title>
     <link rel="alternate" href="https://www.eba.europa.eu/node/20341"/>
     <updated>2026-12-08T16:00:02.000Z</updated>
-    <author><name>EBA</name></author>
-    <category term="guidance"/>
-  </entry>
-  <entry>
-    <id>urn:regevent:v2:eba:node-20335</id>
-    <title>EBA E-mail alert 7 December, 2026</title>
-    <link rel="alternate" href="https://www.eba.europa.eu/node/20335"/>
-    <updated>2026-12-07T16:00:03.000Z</updated>
     <author><name>EBA</name></author>
     <category term="guidance"/>
   </entry>
